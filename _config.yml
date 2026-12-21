@@ -3,12 +3,12 @@
 # This config file is meant for settings that affect your entire site, values
 # which you are expected to set up once and rarely need to edit after that.
 # For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve -l -H localhost`. If you change this file, please restart the 
+# `jekyll serve -l -H localhost`. If you change this file, please restart the
 # server process.
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "sunrise" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Sounak Paul"
 title_separator          : "-"
 name                     : &name "Sounak Paul"
@@ -25,11 +25,12 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Sounak Paul"
-  pronouns         : # example: "she/her"  
-  bio              : "I am a statistician and applied ML researcher with a Ph.D. in Statistics from UChicago, focused on forecasting and inference from noisy, high-dimensional data."
+  pronouns         : # example: "she/her"
+  bio              : "Statistician and applied ML researcher with a Ph.D. in Statistics from UChicago, focused on forecasting and inference from noisy, high-dimensional data."
   location         : "Dallas, TX"
   employer         : "Welltower"
-  uri              : "https://paulsounak96.github.io" 
+  school           : "UChicago"
+  uri              : "https://paulsounak96.github.io"
 
   # Academic websites
   academia         : # URL
@@ -37,7 +38,7 @@ author:
   googlescholar    : # URL
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : # URL
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
@@ -51,8 +52,8 @@ author:
   codepen          : # Username
   dribbble         : # Username
   github           : "paulsounak96"
-  kaggle           : # Username  
-  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
+  kaggle           : # Username
+  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")
 
   # Social media
   artstation       : # Username
