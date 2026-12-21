@@ -1,7 +1,8 @@
 Sounak Paul:
   name        : "Sounak Paul"
-  uri         : "https://paulsounak96.github.io"
-  bio         : "I am a statistician and applied ML researcher with a Ph.D. in Statistics from UChicago, focused on forecasting and inference from noisy, high-dimensional data."
+  bio         : "Statistician and applied ML researcher with a Ph.D. in Statistics from UChicago, focused on forecasting and inference from noisy, high-dimensional data."
+  employer    : "Welltower"
+  school      : "UChicago"
   avatar      : "profile.png"
   linkedin    : "paulsounak96"
   github      : "paulsounak96"

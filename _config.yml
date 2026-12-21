@@ -30,7 +30,6 @@ author:
   location         : "Dallas, TX"
   employer         : "Welltower"
   school           : "UChicago"
-  uri              : "https://paulsounak96.github.io"
 
   # Academic websites
   academia         : # URL
@@ -57,7 +56,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
