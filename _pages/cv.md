@@ -10,12 +10,6 @@ redirect_from:
 
 {% include base_path %}
 
-Sounak Paul
-===========
-
-* Phone: +1 (919) 337-8389
-* Website: https://paulsounak96.github.io | LinkedIn: linkedin.com/in/paulsounak96 | GitHub: github.com/paulsounak96
-
 Education
 =========
 * Ph.D in Statistics, University of Chicago (Oct 2019 -- Aug 2024), GPA: 3.92/4.00
