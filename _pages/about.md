@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Sounak Paul"
+title: "About me"
 author_profile: true
 author: "Sounak Paul"
 redirect_from: 
@@ -17,7 +17,3 @@ Previously, as a Research Statistician Developer at SAS, I developed a hybrid qu
 My Ph.D. research focused on inverse problems in signal and 3D reconstruction. One direction developed deep-learning priors for orbit recovery with applications to cryo-EM (J. Comput. Appl. Math., 2024); another used second-order methods to accelerate stochastic ERM and EM algorithms. During my Ph.D. internships at SAS, I developed multi-objective optimization methods for auto-tuning ARIMA models, and I am a co-inventor on the resulting granted U.S. patent. Earlier, at UAlberta, I proved almost sure limit theorems for heavy-tailed, long-memory linear processes and developed estimators validated on real financial time series (Stochastic Process. Appl., 2022).
 
 I'm drawn to problems where statistical rigor and good engineering both matter: calibrated uncertainty, honest evaluation, and systems that hold up in production.
-
-{% include base_path %}
-
-Connect on [LinkedIn](https://www.linkedin.com/in/paulsounak96/) and [GitHub](https://github.com/paulsounak96).

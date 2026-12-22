@@ -15,3 +15,5 @@ main:
     url: /publications/
   - title: "Research Projects"
     url: /research-projects/
+  - title: "Contact"
+    url: /contact/
