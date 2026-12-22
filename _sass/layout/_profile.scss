@@ -34,18 +34,18 @@
 .profile-card__link { display: inline-block; margin-top: 0.55rem; font-weight: 600; }
 .section-heading { margin-top: 2rem; padding-bottom: 0.4rem; border-bottom: 2px solid var(--global-border-color); }
 
-.experience-list > ul { list-style: none; padding: 0; margin: 1.2rem 0 2rem; }
-.experience-list > ul > li {
-  margin: 0 0 1.1rem;
-  padding: 1.25rem 1.4rem;
-  border: 1px solid var(--global-border-color);
-  border-left: 4px solid var(--global-link-color);
-  border-radius: 0.55rem;
-  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.055);
-  font-weight: 650;
-
-  > ul { margin-top: 0.8rem; padding-left: 1.4rem; font-weight: 400; }
-  > ul > li { margin: 0.4rem 0; line-height: 1.6; }
+.experience-card {
+  h2 { font-size: 1.25rem; margin-bottom: 0.25rem; }
+  h2 small { font-size: 0.78rem; font-weight: 500; color: var(--global-text-color-light); }
+  .experience-card__company { color: var(--global-link-color); font-size: 1.07rem; font-weight: 700; margin: 0.2rem 0; }
+  .experience-card__details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem 1.2rem;
+    color: var(--global-text-color-light);
+    font-size: 0.87rem;
+    margin: 0.15rem 0 0.8rem;
+  }
 }
 
 .publication-card__venue {
