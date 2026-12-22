@@ -1,5 +1,5 @@
 ---
-title: "On the Use of Derivative-Free Optimization for Autotuning ARIMA Models. Under review."
+title: "On the Use of Derivative-Free Optimization for Autotuning ARIMA Models"
 collection: publications
 category: manuscripts
 permalink: /publication/2025-01-01-paul-et-al-derivative-free-optimization-autotuning-arima

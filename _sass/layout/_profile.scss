@@ -1,0 +1,67 @@
+.profile-list {
+  display: grid;
+  gap: 1.1rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.profile-card {
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--global-border-color);
+  border-left: 4px solid var(--global-link-color);
+  border-radius: 0.55rem;
+  background: var(--global-bg-color);
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.055);
+
+  h2, h3 { margin: 0 0 0.4rem; font-family: $sans-serif; line-height: 1.35; }
+  h2 { font-size: 1.22rem; }
+  h3 { font-size: 1.12rem; }
+  p { margin: 0.45rem 0; line-height: 1.65; }
+  ul { margin: 0.65rem 0 0; padding-left: 1.4rem; }
+  li { margin: 0.4rem 0; line-height: 1.6; }
+}
+
+.profile-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.3rem 1rem;
+  align-items: baseline;
+
+  span { color: var(--global-text-color-light); font-size: 0.9rem; }
+}
+
+.profile-card__role { color: var(--global-link-color); font-weight: 600; }
+.profile-card__link { display: inline-block; margin-top: 0.55rem; font-weight: 600; }
+.section-heading { margin-top: 2rem; padding-bottom: 0.4rem; border-bottom: 2px solid var(--global-border-color); }
+
+.experience-list > ul { list-style: none; padding: 0; margin: 1.2rem 0 2rem; }
+.experience-list > ul > li {
+  margin: 0 0 1.1rem;
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--global-border-color);
+  border-left: 4px solid var(--global-link-color);
+  border-radius: 0.55rem;
+  box-shadow: 0 3px 14px rgba(0, 0, 0, 0.055);
+  font-weight: 650;
+
+  > ul { margin-top: 0.8rem; padding-left: 1.4rem; font-weight: 400; }
+  > ul > li { margin: 0.4rem 0; line-height: 1.6; }
+}
+
+.publication-card__venue {
+  color: var(--global-link-color);
+  font-weight: 600;
+  font-size: 0.96rem;
+}
+
+.publication-card__summary p { margin: 0.7rem 0; }
+.publication-card__citation {
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 0.35rem;
+  background: rgba(127, 127, 127, 0.08);
+  border: 1px solid var(--global-border-color);
+
+  span { display: block; color: var(--global-link-color); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  p { margin: 0.35rem 0 0; font-size: 0.9rem; line-height: 1.5; }
+}

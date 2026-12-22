@@ -5,32 +5,20 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
+{% for group in site.publication_category %}
+  {% if group[0] == 'manuscripts' or group[0] == 'patents' %}
+    <h2 class="section-heading">{{ group[1].title }}</h2>
+    <div class="profile-list">
     {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
+      {% if post.category == group[0] %}
+        <article class="profile-card publication-card">
+          <h3>{% if post.link %}<a href="{{ post.link }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h3>
+          <p class="publication-card__venue">{{ post.venue }}</p>
+          <div class="publication-card__summary">{{ post.content }}</div>
+          {% if post.citation %}<div class="publication-card__citation"><span>Cite this work</span><p>{{ post.citation }}</p></div>{% endif %}
+        </article>
       {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+    </div>
+  {% endif %}
+{% endfor %}

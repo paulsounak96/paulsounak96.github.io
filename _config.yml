@@ -191,6 +191,7 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - resume_tex.tex
   - tmp
   - vendor
 keep_files:
